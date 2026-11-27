@@ -1,0 +1,4 @@
+source_country,invalid_country_codes,Unexpected_gender,invalid_years,invalid_indicators,invalid_age_groups,indicator_out_of_range
+GHA,0.0,1,0.0,9,10,1
+KEN,0.0,2,0.0,10,10,1
+ZAF,2.0,2,0.0,9,10,1

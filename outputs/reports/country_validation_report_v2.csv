@@ -1,0 +1,4 @@
+source_country,age_group,country_code,indicator_code,indicator_value,sex
+GHA,10.0,0.0,9.0,1.0,1.0
+KEN,10.0,0.0,10.0,1.0,2.0
+ZAF,10.0,2.0,9.0,1.0,2.0

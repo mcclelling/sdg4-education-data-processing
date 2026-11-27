@@ -1,0 +1,22 @@
+validation_check,records_flagged
+Missing values,30
+Exact duplicates,6
+Duplicate observations,14
+Invalid country codes,2
+Country name mismatches,0
+Unexpected gender categories,5
+Missing gender,1
+Invalid years,0
+Invalid indicator codes,28
+Missing indicator codes,1
+Invalid numerator values,1
+Invalid denominator values,0
+Negative numerator values,0
+Negative denominator values,0
+Zero denominators,0
+Numerator exceeds denominator,0
+Invalid indicator values,0
+Indicator values outside range,3
+Inconsistent indicator calculations,27
+Invalid age groups,30
+Missing age groups,0

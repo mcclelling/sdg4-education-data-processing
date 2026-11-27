@@ -1,0 +1,11 @@
+country,country_label,year,indicator,age_category,gender,enrolled,population,rate,verification_status
+GHA,Ghana,2025,ENROL_RATE,15-17,Female,870,1000,87.0,Verified
+GHA,Ghana,2025,ENROL_RATE,15-17,Male,860,1000,86.0,Verified
+GHA,Ghana,2025,ENROL_RATE,18-20,Female,720,900,80.0,Verified
+GHA,Ghana,2025,ENROL_RATE,18-20,Male,710,900,78.9,Verified
+GHA,Ghana,2025,ENROL_RATE,20-18,F,700,900,120.0,Pending
+GHA,Ghana,2025,ENROL_RATE,18-20,,710,900,78.9,Pending
+GHA,Ghana,2025,ENROL_RATE,15-17,Female,870,,87.0,Pending
+GHA,Ghana,2025,ENROL_RATE,15-17,Male,860,1000,86.0,Verified
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Female,720,900,80.0,Verified
+GHA,Ghana,2025,ENROL_RATE,18-20,Male,710,900,78.9,Verified

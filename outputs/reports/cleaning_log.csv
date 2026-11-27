@@ -1,0 +1,40 @@
+record_id,source_country,source_file,column_name,original_value,cleaned_value,action,reason
+4,GHA,GHA_submission.csv,sex,F,Female,Standardised label,Standardised gender labels using the approved mapping
+10,KEN,KEN_submission.csv,sex,F,Female,Standardised label,Standardised gender labels using the approved mapping
+11,KEN,KEN_submission.csv,sex,M,Male,Standardised label,Standardised gender labels using the approved mapping
+23,ZAF,ZAF_submission.csv,sex,M,Male,Standardised label,Standardised gender labels using the approved mapping
+24,ZAF,ZAF_submission.csv,sex,female,Female,Standardised label,Standardised gender labels using the approved mapping
+21,ZAF,ZAF_submission.csv,country_code,Z,ZAF,Standardised country code,Used source-country identifier to standardise country code
+22,ZAF,ZAF_submission.csv,country_code,ZF,ZAF,Standardised country code,Used source-country identifier to standardise country code
+21,ZAF,ZAF_submission.csv,country_name,SA,South Africa,Standardised country name,Mapped country name using the country reference dictionary
+22,ZAF,ZAF_submission.csv,country_name,SAfrica,South Africa,Standardised country name,Mapped country name using the country reference dictionary
+0,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+1,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+2,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+3,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+4,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+5,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+6,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+7,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+9,GHA,GHA_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+10,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+11,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+12,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+13,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+14,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+15,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+16,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+17,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+18,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+19,KEN,KEN_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+20,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+21,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+24,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+25,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+26,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+27,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+28,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+29,ZAF,ZAF_submission.csv,indicator_code,ENROL_RATE,ENROLMENT_RATE,Standardised indicator label,Corrected known indicator formatting variations using the mapping
+18,KEN,KEN_submission.csv,numerator,"1,000",1000,Standardised numeric formatting,Removed thousands separator for numeric conversion
+28,ZAF,ZAF_submission.csv,numerator,not available,,Converted invalid value to missing,Original value could not be interpreted as numeric
+27,ZAF,ZAF_submission.csv,denominator,"1,000",1000,Standardised numeric formatting,Removed thousands separator for numeric conversion

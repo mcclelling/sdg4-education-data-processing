@@ -1,0 +1,7 @@
+source_country,indicator_code,records_submitted,records_assessable,average_calculated_indicator,discrepancy_count,not_assessable_count
+GHA,ENROLMENT_RATE,1,1,80.0,0,0
+GHA,ENROL_RATE,9,8,81.68,1,1
+KEN,ENROL_RATE,10,10,86.7,1,0
+ZAF,ENROL_,1,1,75.56,0,0
+ZAF,ENROL_RATE,8,6,79.96,2,2
+ZAF,,1,1,77.78,0,0

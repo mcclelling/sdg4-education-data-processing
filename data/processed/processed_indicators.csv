@@ -1,0 +1,31 @@
+country_code,country_name,year,indicator_code,age_group,sex,numerator,denominator,indicator_value,verification_status,source_country,source_file,source_note,numerator_numeric,denominator_numeric,calculated_indicator,submitted_indicator_numeric,indicator_difference,indicator_status
+GHA,Ghana,2025,ENROL_RATE,15-17,Female,870,1000,87.0,Verified,GHA,GHA_submission.csv,,870,1000,87.0,87.0,0.0,Consistent
+GHA,Ghana,2025,ENROL_RATE,15-17,Male,860,1000,86.0,Verified,GHA,GHA_submission.csv,,860,1000,86.0,86.0,0.0,Consistent
+GHA,Ghana,2025,ENROL_RATE,18-20,Female,720,900,80.0,Verified,GHA,GHA_submission.csv,,720,900,80.0,80.0,0.0,Consistent
+GHA,Ghana,2025,ENROL_RATE,18-20,Male,710,900,78.9,Verified,GHA,GHA_submission.csv,,710,900,78.88888888888889,78.9,0.011111111111119953,Consistent
+GHA,Ghana,2025,ENROL_RATE,20-18,F,700,900,120.0,Pending,GHA,GHA_submission.csv,,700,900,77.77777777777779,120.0,42.222222222222214,Discrepancy
+GHA,Ghana,2025,ENROL_RATE,18-20,,710,900,78.9,Pending,GHA,GHA_submission.csv,,710,900,78.88888888888889,78.9,0.011111111111119953,Consistent
+GHA,Ghana,2025,ENROL_RATE,15-17,Female,870,,87.0,Pending,GHA,GHA_submission.csv,,870,,,87.0,,Not assessable
+GHA,Ghana,2025,ENROL_RATE,15-17,Male,860,1000,86.0,Verified,GHA,GHA_submission.csv,,860,1000,86.0,86.0,0.0,Consistent
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Female,720,900,80.0,Verified,GHA,GHA_submission.csv,,720,900,80.0,80.0,0.0,Consistent
+GHA,Ghana,2025,ENROL_RATE,18-20,Male,710,900,78.9,Verified,GHA,GHA_submission.csv,,710,900,78.88888888888889,78.9,0.011111111111119953,Consistent
+KEN,Kenya,2025,ENROL_RATE,15-17,F,900,1000,90.0,,KEN,KEN_submission.csv,,900,1000,90.0,90.0,0.0,Consistent
+KEN,Kenya,2025,ENROL_RATE,15-17,M,880,1000,88.0,,KEN,KEN_submission.csv,,880,1000,88.0,88.0,0.0,Consistent
+KEN,Kenya,2025,ENROL_RATE,18 to 20,Female,750,900,83.3,,KEN,KEN_submission.csv,,750,900,83.33333333333334,83.3,0.03333333333334565,Consistent
+KEN,Kenya,2025,ENROL_RATE,18-20,Male,730,900,81.1,,KEN,KEN_submission.csv,,730,900,81.11111111111111,81.1,0.011111111111119953,Consistent
+KEN,Kenya,2025,ENROL_RATE,15-17,Female,910,1000,91.0,,KEN,KEN_submission.csv,,910,1000,91.0,91.0,0.0,Consistent
+KEN,Kenya,2025,ENROL_RATE,15-17,Male,880,1000,88.0,,KEN,KEN_submission.csv,,880,1000,88.0,88.0,0.0,Consistent
+KEN,Kenya,2025,ENROL_RATE,18-20,Female,750,900,83.3,,KEN,KEN_submission.csv,,750,900,83.33333333333334,83.3,0.03333333333334565,Consistent
+KEN,Kenya,2025,ENROL_RATE,18-20,Male,730,900,81.1,,KEN,KEN_submission.csv,,730,900,81.11111111111111,81.1,0.011111111111119953,Consistent
+KEN,Kenya,2025,ENROL_RATE,15-17,Female,"1,000",1000,100.0,,KEN,KEN_submission.csv,,1000,1000,100.0,100.0,0.0,Consistent
+KEN,Kenya,2025,ENROL_RATE,20-18,Male,730,900,120.0,,KEN,KEN_submission.csv,,730,900,81.11111111111111,120.0,38.888888888888886,Discrepancy
+ZAF,South Africa,2025,ENROL_RATE,15-17,Female,850,1000,85.0,,ZAF,ZAF_submission.csv,,850,1000,85.0,85.0,0.0,Consistent
+Z,SA,2025,ENROL_RATE,15.17,Male,820,1000,82.0,,ZAF,ZAF_submission.csv,,820,1000,82.0,82.0,0.0,Consistent
+ZF,SAfrica,2025,,18-20,Female,700,900,77.8,,ZAF,ZAF_submission.csv,,700,900,77.77777777777779,77.8,0.022222222222211485,Consistent
+ZAF,South Africa,2025,ENROL_,18-20,M,680,900,75.6,,ZAF,ZAF_submission.csv,,680,900,75.55555555555556,75.6,0.04444444444443718,Consistent
+ZAF,South Africa,2025,ENROL_RATE,15-17,female,,1000,85.0,,ZAF,ZAF_submission.csv,,,1000,,85.0,,Not assessable
+ZAF,South Africa,2025,ENROL_RATE,18-20,Male,720,900,80.0,,ZAF,ZAF_submission.csv,,720,900,80.0,80.0,0.0,Consistent
+ZAF,South Africa,2025,ENROL_RATE,15-17,Female,850,1000,85.0,,ZAF,ZAF_submission.csv,duplicate submission,850,1000,85.0,85.0,0.0,Consistent
+ZAF,South Africa,2025,ENROL_RATE,18-20,Female,700,"1,000",77.8,,ZAF,ZAF_submission.csv,,700,1000,70.0,77.8,7.799999999999997,Discrepancy
+ZAF,South Africa,2025,ENROL_RATE,15-17,Male,not available,1000,82.0,,ZAF,ZAF_submission.csv,,,1000,,82.0,,Not assessable
+ZAF,South Africa,2025,ENROL_RATE,18-20,Female,700,900,105.0,,ZAF,ZAF_submission.csv,,700,900,77.77777777777779,105.0,27.222222222222214,Discrepancy

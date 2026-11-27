@@ -1,0 +1,4 @@
+source_country,Flag for review,Pass,Unable to calculate or compare,total_records,pass_percentage,invalid_country_codes,Unexpected_gender,invalid_years,invalid_indicators,invalid_age_groups,indicator_out_of_range,status_total,reconciliation_check
+GHA,1,8,1,10,80.0,0.0,1,0.0,9,10,1,10,True
+KEN,1,9,0,10,90.0,0.0,2,0.0,10,10,1,10,True
+ZAF,2,4,2,8,50.0,2.0,2,0.0,9,10,1,8,True

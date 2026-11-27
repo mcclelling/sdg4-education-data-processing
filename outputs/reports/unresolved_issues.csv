@@ -1,0 +1,3 @@
+record_id,source_country,source_file,column_name,reported_value,issue,status,recommended_action
+4,GHA,GHA_submission.csv,age_group,20-18,Invalid age-group range,Pending review,Confirm intended age group with submitting country
+19,KEN,KEN_submission.csv,age_group,20-18,Invalid age-group range,Pending review,Confirm intended age group with submitting country

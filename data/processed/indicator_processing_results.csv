@@ -1,0 +1,29 @@
+country_code,country_name,year,indicator_code,age_group,sex,numerator,denominator,indicator_value,verification_status,source_country,source_file,source_note,calculated_value,calculation_difference,calculation_status
+GHA,Ghana,2025,ENROLMENT_RATE,15-17,Female,870.0,1000.0,87.0,Verified,GHA,GHA_submission.csv,,87.0,0.0,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,15-17,Male,860.0,1000.0,86.0,Verified,GHA,GHA_submission.csv,,86.0,0.0,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Female,720.0,900.0,80.0,Verified,GHA,GHA_submission.csv,,80.0,0.0,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Male,710.0,900.0,78.9,Verified,GHA,GHA_submission.csv,,78.88888888888889,0.011111111111119953,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,20-18,Female,700.0,900.0,120.0,Pending,GHA,GHA_submission.csv,,77.77777777777779,42.222222222222214,Flag for review
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,,710.0,900.0,78.9,Pending,GHA,GHA_submission.csv,,78.88888888888889,0.011111111111119953,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,15-17,Female,870.0,,87.0,Pending,GHA,GHA_submission.csv,,,,Unable to calculate or compare
+GHA,Ghana,2025,ENROLMENT_RATE,15-17,Male,860.0,1000.0,86.0,Verified,GHA,GHA_submission.csv,,86.0,0.0,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Female,720.0,900.0,80.0,Verified,GHA,GHA_submission.csv,,80.0,0.0,Pass
+GHA,Ghana,2025,ENROLMENT_RATE,18-20,Male,710.0,900.0,78.9,Verified,GHA,GHA_submission.csv,,78.88888888888889,0.011111111111119953,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,15-17,Female,900.0,1000.0,90.0,,KEN,KEN_submission.csv,,90.0,0.0,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,15-17,Male,880.0,1000.0,88.0,,KEN,KEN_submission.csv,,88.0,0.0,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,18-20,Female,750.0,900.0,83.3,,KEN,KEN_submission.csv,,83.33333333333334,0.03333333333334565,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,18-20,Male,730.0,900.0,81.1,,KEN,KEN_submission.csv,,81.11111111111111,0.011111111111119953,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,15-17,Female,910.0,1000.0,91.0,,KEN,KEN_submission.csv,,91.0,0.0,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,15-17,Male,880.0,1000.0,88.0,,KEN,KEN_submission.csv,,88.0,0.0,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,18-20,Female,750.0,900.0,83.3,,KEN,KEN_submission.csv,,83.33333333333334,0.03333333333334565,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,18-20,Male,730.0,900.0,81.1,,KEN,KEN_submission.csv,,81.11111111111111,0.011111111111119953,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,15-17,Female,1000.0,1000.0,100.0,,KEN,KEN_submission.csv,,100.0,0.0,Pass
+KEN,Kenya,2025,ENROLMENT_RATE,20-18,Male,730.0,900.0,120.0,,KEN,KEN_submission.csv,,81.11111111111111,38.888888888888886,Flag for review
+ZAF,South Africa,2025,ENROLMENT_RATE,15-17,Female,850.0,1000.0,85.0,,ZAF,ZAF_submission.csv,,85.0,0.0,Pass
+ZAF,South Africa,2025,ENROLMENT_RATE,15-17,Male,820.0,1000.0,82.0,,ZAF,ZAF_submission.csv,,82.0,0.0,Pass
+ZAF,South Africa,2025,ENROLMENT_RATE,15-17,Female,,1000.0,85.0,,ZAF,ZAF_submission.csv,,,,Unable to calculate or compare
+ZAF,South Africa,2025,ENROLMENT_RATE,18-20,Male,720.0,900.0,80.0,,ZAF,ZAF_submission.csv,,80.0,0.0,Pass
+ZAF,South Africa,2025,ENROLMENT_RATE,15-17,Female,850.0,1000.0,85.0,,ZAF,ZAF_submission.csv,duplicate submission,85.0,0.0,Pass
+ZAF,South Africa,2025,ENROLMENT_RATE,18-20,Female,700.0,1000.0,77.8,,ZAF,ZAF_submission.csv,,70.0,7.799999999999997,Flag for review
+ZAF,South Africa,2025,ENROLMENT_RATE,15-17,Male,,1000.0,82.0,,ZAF,ZAF_submission.csv,,,,Unable to calculate or compare
+ZAF,South Africa,2025,ENROLMENT_RATE,18-20,Female,700.0,900.0,105.0,,ZAF,ZAF_submission.csv,,77.77777777777779,27.222222222222214,Flag for review

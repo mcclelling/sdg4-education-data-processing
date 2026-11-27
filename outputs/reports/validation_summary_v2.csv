@@ -1,0 +1,7 @@
+validation_check,records_flagged,percentage_flagged
+country_code,2,6.67
+sex,5,16.67
+indicator_code,28,93.33
+age_group,30,100.0
+year,0,0.0
+indicator_value,3,10.0

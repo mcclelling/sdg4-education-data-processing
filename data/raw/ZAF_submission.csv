@@ -1,0 +1,11 @@
+country_code,country_name,year,indicator_code,age_group,sex,numerator,denominator,indicator_value,source_note
+ZAF,South Africa,2025,ENROL_RATE,15-17,Female,850,1000,85.0,
+Z,SA,2025,ENROL_RATE,15.17,Male,820,1000,82.0,
+ZF,SAfrica,2025,,18-20,Female,700,900,77.8,
+ZAF,South Africa,2025,ENROL_,18-20,M,680,900,75.6,
+ZAF,South Africa,2025,ENROL_RATE,15-17,female,,1000,85.0,
+ZAF,South Africa,2025,ENROL_RATE,18-20,Male,720,900,80.0,
+ZAF,South Africa,2025,ENROL_RATE,15-17,Female,850,1000,85.0,duplicate submission
+ZAF,South Africa,2025,ENROL_RATE,18-20,Female,700,"1,000",77.8,
+ZAF,South Africa,2025,ENROL_RATE,15-17,Male,not available,1000,82.0,
+ZAF,South Africa,2025,ENROL_RATE,18-20,Female,700,900,105.0,
